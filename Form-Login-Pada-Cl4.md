@@ -1,4 +1,4 @@
-# Muhammad Rizky Fadly - 1800016149 - TEKWEB LANJUT KELAS C - PRAKTIKUM TEKWEB LANJUT KELAS C
+## Muhammad Rizky Fadly - 1800016149 - TEKWEB LANJUT KELAS C - PRAKTIKUM TEKWEB LANJUT KELAS C
 
 1. Buka Aplikasi XAMPP, lalu klik start pada kolom Apache dan MySql
 ![Screenshot (595)](https://user-images.githubusercontent.com/62319796/87164458-fe260480-c2f2-11ea-885b-a7e3b3ecfa0a.png)
